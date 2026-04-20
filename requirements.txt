@@ -1,0 +1,7 @@
+mcp
+pyodbc
+httpx
+llama-index
+llama-index-llms-ollama
+python-dotenv
+streamlit
