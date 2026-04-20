@@ -20,11 +20,11 @@ if st.session_state.get("show_proposal"):
     st.subheader("Forslag til workflow")
 
     steps = [
-        "Modtag liste af regninger fra bruger",
-        "Slå medarbejder op i HR-database",
-        "Tjek ansættelsesstatus for regningsperiode",
-        "Godkend eller afvis hver regning",
-        "Send notifikation til bruger med resultat",
+        "Hent fakturaer fra Outlook",
+        "Slå medarbejder op i OneSystem",
+        "Tjek ansættelsesstatus for medarbejder i perioden",
+        "Godkend eller afvis hver faktura",
+        "Send notifikation til bruger med samlet resultat til godkendelse",
     ]
 
     for i, step in enumerate(steps, 1):
